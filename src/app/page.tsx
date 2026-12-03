@@ -12,6 +12,7 @@ import {
   XCircle,
   Prohibit,
   Info,
+  ShareNetwork,
 } from "@phosphor-icons/react/dist/ssr";
 import { Reveal } from "@/components/Reveal";
 import { CountryBriefPicker } from "@/components/CountryBriefPicker";
@@ -173,7 +174,29 @@ export default function Home() {
                   </video>
                 </PhoneFrame>
               </Reveal>
+              <Reveal delay={200}>
+                <div className="col-span-2">
+                  <PhoneFrame>
+                    <video
+                      className="aspect-[9/16] w-full bg-black"
+                      controls
+                      preload="metadata"
+                      poster="/videos/ejemplo-3-poster.jpg"
+                    >
+                      <source src="/videos/ejemplo-3.mp4" type="video/mp4" />
+                    </video>
+                  </PhoneFrame>
+                </div>
+              </Reveal>
             </div>
+            <Reveal delay={240}>
+              <div className="mx-auto mt-6 flex max-w-sm items-start gap-3 rounded-adipa bg-white/10 p-4 text-left backdrop-blur-sm sm:max-w-none sm:mx-0">
+                <ShareNetwork size={22} weight="fill" className="mt-0.5 shrink-0 text-white" />
+                <p className="text-sm text-white/90">
+                  Si quieres, también puedes subir tu video a tus redes sociales: lo comentamos y lo repostamos con gusto.
+                </p>
+              </div>
+            </Reveal>
           </div>
           <Reveal delay={150}>
             <div className="adipa-avatar-float relative mx-auto h-64 w-64 sm:h-80 sm:w-80">

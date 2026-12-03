@@ -12,26 +12,22 @@ const TESTIMONIALS: { name: string; country: Country; quote: string }[] = [
   {
     name: "Camila Ríos",
     country: "Colombia",
-    quote:
-      "Grabar mis videos fue más fácil de lo que pensé, sin guion ni presión. Y de paso me llevé un curso que sí me sirvió.",
+    quote: "Me gustó mucho crear contenido para ADIPA, tengo libre creatividad.",
   },
   {
     name: "Mateo Morales",
     country: "México",
-    quote:
-      "Me gustó poder contar mi experiencia con mis propias palabras. Todo el proceso fue rápido y claro.",
+    quote: "El curso me encantó y pude compartir mi experiencia con mis palabras.",
   },
   {
     name: "Valeria Gómez",
     country: "Colombia",
-    quote:
-      "No esperaba que fuera tan sencillo: grabé mis dos videos en una tarde y ya tenía acceso al curso.",
+    quote: "Grabar fue súper fácil, sin presión, y de paso me quedé con el curso.",
   },
   {
     name: "Rodrigo Fernández",
     country: "México",
-    quote:
-      "Fue chévere poder hablar de mi experiencia real con ADIPA, sin nada forzado ni impostado.",
+    quote: "Me encantó poder contar mi experiencia real con ADIPA, muy natural.",
   },
 ];
 
