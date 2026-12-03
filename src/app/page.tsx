@@ -139,74 +139,59 @@ export default function Home() {
       <section id="ejemplos" className="relative overflow-hidden bg-gradient-to-br from-brand-purple to-brand-cyan py-20 text-white sm:py-28">
         <WaveDivider fill="#F3F4FF" flip />
         <div className="pointer-events-none absolute -left-20 bottom-10 h-64 w-64 rounded-full bg-white/10 blur-3xl" />
-        <div className="relative mx-auto grid max-w-5xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14 lg:px-8">
-          <div>
+        <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+          <Reveal>
+            <h2 className="text-center text-2xl font-bold">
+              Videos de ejemplo 🚀
+            </h2>
+            <p className="mx-auto mt-3 max-w-xl text-center text-[15px] text-white/80">
+              Contenido real, cercano y auténtico.
+            </p>
+          </Reveal>
+          <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-3 sm:gap-5">
             <Reveal>
-              <h2 className="text-center text-2xl font-bold lg:text-left">
-                Videos de ejemplo 🚀
-              </h2>
-              <p className="mx-auto mt-3 max-w-xl text-center text-[15px] text-white/80 lg:mx-0 lg:text-left">
-                Contenido real, cercano y auténtico.
-              </p>
+              <PhoneFrame>
+                <video
+                  className="aspect-[9/16] w-full bg-black"
+                  controls
+                  preload="metadata"
+                  poster="/videos/ejemplo-1-poster.jpg"
+                >
+                  <source src="/videos/ejemplo-1.mp4" type="video/mp4" />
+                </video>
+              </PhoneFrame>
             </Reveal>
-            <div className="mt-8 grid grid-cols-2 gap-5">
-              <Reveal>
-                <PhoneFrame>
-                  <video
-                    className="aspect-[9/16] w-full bg-black"
-                    controls
-                    preload="metadata"
-                    poster="/videos/ejemplo-1-poster.jpg"
-                  >
-                    <source src="/videos/ejemplo-1.mp4" type="video/mp4" />
-                  </video>
-                </PhoneFrame>
-              </Reveal>
-              <Reveal delay={120}>
-                <PhoneFrame>
-                  <video
-                    className="aspect-[9/16] w-full bg-black"
-                    controls
-                    preload="metadata"
-                    poster="/videos/ejemplo-2-poster.jpg"
-                  >
-                    <source src="/videos/ejemplo-2.mp4" type="video/mp4" />
-                  </video>
-                </PhoneFrame>
-              </Reveal>
-              <Reveal delay={200}>
-                <div className="col-span-2">
-                  <PhoneFrame>
-                    <video
-                      className="aspect-[9/16] w-full bg-black"
-                      controls
-                      preload="metadata"
-                      poster="/videos/ejemplo-3-poster.jpg"
-                    >
-                      <source src="/videos/ejemplo-3.mp4" type="video/mp4" />
-                    </video>
-                  </PhoneFrame>
-                </div>
-              </Reveal>
-            </div>
-            <Reveal delay={240}>
-              <div className="mx-auto mt-6 flex max-w-sm items-start gap-3 rounded-adipa bg-white/10 p-4 text-left backdrop-blur-sm sm:max-w-none sm:mx-0">
-                <ShareNetwork size={22} weight="fill" className="mt-0.5 shrink-0 text-white" />
-                <p className="text-sm text-white/90">
-                  Comparte tu contenido, etiquétanos para comentarlo y repostearlo.
-                </p>
-              </div>
+            <Reveal delay={120}>
+              <PhoneFrame>
+                <video
+                  className="aspect-[9/16] w-full bg-black"
+                  controls
+                  preload="metadata"
+                  poster="/videos/ejemplo-2-poster.jpg"
+                >
+                  <source src="/videos/ejemplo-2.mp4" type="video/mp4" />
+                </video>
+              </PhoneFrame>
+            </Reveal>
+            <Reveal delay={200}>
+              <PhoneFrame>
+                <video
+                  className="aspect-[9/16] w-full bg-black"
+                  controls
+                  preload="metadata"
+                  poster="/videos/ejemplo-3-poster.jpg"
+                >
+                  <source src="/videos/ejemplo-3.mp4" type="video/mp4" />
+                </video>
+              </PhoneFrame>
             </Reveal>
           </div>
-          <Reveal delay={150}>
-            <div className="adipa-avatar-float relative mx-auto h-64 w-64 sm:h-80 sm:w-80">
-              <div className="absolute inset-0 rounded-full bg-white/15 blur-2xl" />
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/creadora-selfie.jpg"
-                alt="Creadora de contenido grabándose para ADIPA"
-                className="relative h-full w-full rounded-full object-cover shadow-2xl ring-4 ring-white/40"
-              />
+          <Reveal delay={280}>
+            <div className="mx-auto mt-10 flex max-w-xl items-center justify-center gap-2 text-center">
+              <ShareNetwork size={20} weight="fill" className="shrink-0 text-white" />
+              <p className="text-sm text-white/90">
+                Comparte tu contenido, etiquétanos para comentarlo y repostearlo.
+              </p>
             </div>
           </Reveal>
         </div>
