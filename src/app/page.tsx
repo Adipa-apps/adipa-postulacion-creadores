@@ -193,7 +193,7 @@ export default function Home() {
               <div className="mx-auto mt-6 flex max-w-sm items-start gap-3 rounded-adipa bg-white/10 p-4 text-left backdrop-blur-sm sm:max-w-none sm:mx-0">
                 <ShareNetwork size={22} weight="fill" className="mt-0.5 shrink-0 text-white" />
                 <p className="text-sm text-white/90">
-                  Si quieres, también puedes subir tu video a tus redes sociales: lo comentamos y lo repostamos con gusto.
+                  Comparte tu contenido, etiquétanos para comentarlo y repostearlo.
                 </p>
               </div>
             </Reveal>
